@@ -3,7 +3,7 @@ from note import Note
 
 
 def afficher_message():
-    print("Bienvenue dans la gestion des étudiants")
+    print("Bienvenue dans la gestion des étudiants et des notes")
 
 
 if __name__ == "__main__":
