@@ -13,3 +13,6 @@ class GestionEtudiants:
 
     def ajouter(self, etudiant):
         self.etudiants.append(etudiant)
+
+    def supprimer(self, id):
+        self.etudiants = [e for e in self.etudiants if e.id != id]
