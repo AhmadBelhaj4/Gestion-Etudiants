@@ -17,3 +17,8 @@ class GestionNotes:
     def afficher(self):
         for n in self.notes:
             print(n)
+
+    def moyenne(self):
+        if not self.notes:
+            return 0
+        return sum(n.valeur for n in self.notes) / len(self.notes)
