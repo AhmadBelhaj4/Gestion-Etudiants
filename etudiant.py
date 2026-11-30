@@ -6,3 +6,10 @@ class Etudiant:
 
     def __str__(self):
         return f"Etudiant {self.id} : {self.prenom} {self.nom}"
+
+class GestionEtudiants:
+    def __init__(self):
+        self.etudiants = []
+
+    def ajouter(self, etudiant):
+        self.etudiants.append(etudiant)
