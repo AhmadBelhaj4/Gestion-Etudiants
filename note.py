@@ -13,3 +13,7 @@ class GestionNotes:
 
     def ajouter(self, note):
         self.notes.append(note)
+
+    def afficher(self):
+        for n in self.notes:
+            print(n)
