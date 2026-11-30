@@ -1,9 +1,9 @@
-from etudiant import Etudiant
+﻿from etudiant import Etudiant
 from note import Note
 
 
 def afficher_message():
-    print("Bienvenue")
+    print("Bienvenue dans la gestion des étudiants")
 
 
 if __name__ == "__main__":
