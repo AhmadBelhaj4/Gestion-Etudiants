@@ -6,3 +6,10 @@ class Note:
 
     def __str__(self):
         return f"{self.etudiant.nom} - {self.matiere} : {self.valeur}"
+
+class GestionNotes:
+    def __init__(self):
+        self.notes = []
+
+    def ajouter(self, note):
+        self.notes.append(note)
