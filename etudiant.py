@@ -16,3 +16,7 @@ class GestionEtudiants:
 
     def supprimer(self, id):
         self.etudiants = [e for e in self.etudiants if e.id != id]
+
+    def afficher(self):
+        for e in self.etudiants:
+            print(e)
